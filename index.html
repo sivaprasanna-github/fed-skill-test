@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FED Skills Test — Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="grid">
+      <!-- Sidebar -->
+      <aside class="card sidebar">
+        <div class="header">
+          <div>
+            <div class="title">Patients</div>
+            <div class="subtitle">Select a patient</div>
+          </div>
+        </div>
+        <div class="patient-list" id="patientList"></div>
+        <div class="small note">* Only Jessica Taylor’s data is required.</div>
+      </aside>
+
+      <!-- Main -->
+      <main class="card main">
+        <div class="header">
+          <div>
+            <div class="title">Diagnosis History</div>
+            <div class="subtitle">Coalition Technologies API Data</div>
+          </div>
+        </div>
+
+        <div class="profile">
+          <div class="profile-img">
+            <img id="profilePic" src="" alt="Profile">
+          </div>
+          <div class="profile-info">
+            <h2 id="patientName">—</h2>
+            <div id="patientMeta" class="small">DOB: — • Phone: —</div>
+            <div class="info-grid">
+              <div class="info-chip" id="insuranceChip">Insurance: —</div>
+              <div class="info-chip" id="emergencyChip">Emergency: —</div>
+              <div class="info-chip" id="ageChip">Age: —</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-card">
+            <p class="small">Respiratory Rate</p>
+            <h3 id="respRate">— bpm</h3>
+          </div>
+          <div class="stat-card">
+            <p class="small">Temperature</p>
+            <h3 id="temp">— °F</h3>
+          </div>
+          <div class="stat-card">
+            <p class="small">Heart Rate</p>
+            <h3 id="heartRate">— bpm</h3>
+          </div>
+        </div>
+
+        <canvas id="bpChart" height="120"></canvas>
+
+        <div class="lists">
+          <div class="card">
+            <h4>Diagnostic List</h4>
+            <ul id="diagnosticList"><li class="small">—</li></ul>
+          </div>
+          <div class="card">
+            <h4>Lab Results</h4>
+            <ul id="labResults"><li class="small">—</li></ul>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
